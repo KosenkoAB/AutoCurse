@@ -1,12 +1,12 @@
-package AssertsBasic;
+package ui_tests.AssertsBasic;
 
 import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.Selenide;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
-import object.AuthPage;
-import object.ConfiguratorMain;
-import object.PageForFourTest;
+import ui_tests.AuthPage;
+import Common.ConfiguratorMain;
+import ui_tests.PageForFourTest;
 import org.openqa.selenium.Alert;
 
 import static com.codeborne.selenide.Selenide.$x;

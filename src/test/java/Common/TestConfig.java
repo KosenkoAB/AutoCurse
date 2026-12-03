@@ -1,7 +1,10 @@
+package Common;
+
 import org.aeonbits.owner.Config;
 
 
-@Config.Sources("classpath:config.properties")
+//@Config.Sources("classpath:Common/config.properties")
+@Config.Sources("file:src/test/java/Common/config.properties")
 
 public interface TestConfig extends Config {
 

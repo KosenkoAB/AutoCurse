@@ -1,3 +1,4 @@
+import Common.Configurator;
 import com.codeborne.selenide.*;
 import org.junit.jupiter.api.*;
 import org.openqa.selenium.Alert;

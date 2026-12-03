@@ -1,14 +1,15 @@
+package ui_tests;
 
+import Common.ConfiguratorMain;
 import com.codeborne.selenide.Selenide;
 
 import com.codeborne.selenide.logevents.SelenideLogger;
 import groovy.util.logging.Slf4j;
 import io.qameta.allure.selenide.AllureSelenide;
-import object.AuthPage;
-import object.ConfiguratorMain;
 import org.junit.jupiter.api.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import ui_tests.AssertsBasic.AssertAuthPage;
 
 import static com.codeborne.selenide.Selenide.sleep;
 
@@ -36,15 +37,15 @@ public class ChecksAuthPage {
         Selenide.open(ConfiguratorMain.config.baseUrl());
     }
 
-
     AuthPage authPage = new AuthPage();
-    AssertsBasic.AssertAuthPage assertAuthPage = new AssertsBasic.AssertAuthPage();
+    AssertAuthPage assertAuthPage = new AssertAuthPage();
 
 
 
     @DisplayName("Тест-кейс успешная авторизация")
     @Test
     @Tag("Page")
+    @Tag("Smoke")
     public void successLoginIn(){
         log.info("Проверка авторизации с валидными данными");
         authPage.clickAdminButton();
@@ -67,6 +68,7 @@ public class ChecksAuthPage {
     @DisplayName("Тест-кейс НЕ успешная авторизация")
     @Test
     @Tag("Page")
+    @Tag("Smoke")
     public void invalidLoginIn(){
         log.info("Проверка авторизации с НЕ валидными данными");
         authPage.clickAdminButton();

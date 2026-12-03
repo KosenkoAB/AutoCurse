@@ -1,26 +1,29 @@
+package api_tests;
 
+import Common.Configurator;
 import io.qameta.allure.Step;
 import io.qameta.allure.restassured.AllureRestAssured;
 import io.restassured.builder.RequestSpecBuilder;
 import io.restassured.filter.log.LogDetail;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
-import io.restassured.response.ValidatableResponse;
 import io.restassured.specification.RequestSpecification;
 import org.assertj.core.api.Assertions;
 import org.junit.jupiter.api.Tag;
 import org.junit.jupiter.api.Test;
+
 import static io.restassured.RestAssured.basic;
 import static io.restassured.RestAssured.given;
-import static org.hamcrest.Matchers.*;
+import static org.hamcrest.Matchers.notNullValue;
 
 
-public class ApiWork {
+public class ApiWorkOld {
 
-    @Step("Получание списка товаров")
+    @Step("Получение списка товаров")
     @Test
     @Tag("api")
-    void rest() {
+    @Tag("Smoke")
+    void getGoodsList() {
         given()
                 .filter(new AllureRestAssured())
                 .baseUri(Configurator.CONFIG.baseUrl())
@@ -42,7 +45,7 @@ public class ApiWork {
             .log(LogDetail.ALL)
             .build();
 
-    @Step("Получание списка товаров с реквест спекой")
+    @Step("Получение списка товаров с реквест спекой")
     @Test
     @Tag("api")
     void spec() {
@@ -110,6 +113,7 @@ public class ApiWork {
     @Step("Проверка добавления товара и удаление")
     @Test
     @Tag("api")
+    @Tag("Smoke")
     void addAssert() {
         given()
                 .filter(new AllureRestAssured())
@@ -238,6 +242,7 @@ public class ApiWork {
     @Step("Проверка удаления товара delete200")
     @Test
     @Tag("api")
+    @Tag("Smoke")
     void delete200() {
         given()
                 .filter(new AllureRestAssured())
@@ -301,6 +306,7 @@ public class ApiWork {
     @Step("Проверка частичного обновления товара patch200")
     @Test
     @Tag("api")
+    @Tag("Smoke")
     void patch200() {
         given()
                 .filter(new AllureRestAssured())
@@ -418,11 +424,12 @@ public class ApiWork {
 
     @Step("Проверка удаления не существующего товара")
     @Test
+    @Tag("api")
     void del(){
         given()
                 .filter(new AllureRestAssured())
                 .spec(asd)
-                .pathParam("id", 50)
+                .pathParam("id", 218)
                 .when()
                 .delete("/goods/{id}")
                 .then()

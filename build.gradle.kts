@@ -96,3 +96,10 @@ tasks.register<Test>("Page") {
     outputs.upToDateWhen { false }
     systemProperty("allure.results.directory", "build/allure-results")
 }
+
+tasks.register<Test>("Smoke") {
+    testTaskConfigurator()
+    useJUnitPlatform { includeTags("Smoke") }
+    outputs.upToDateWhen { false }
+    systemProperty("allure.results.directory", "build/allure-results")
+}

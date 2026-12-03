@@ -1,5 +1,6 @@
-package object;
+package ui_tests;
 
+import Common.ConfiguratorMain;
 import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;

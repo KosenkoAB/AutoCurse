@@ -1,14 +1,14 @@
-import com.codeborne.selenide.Condition;
+package ui_tests;
+
+import Common.ConfiguratorMain;
 import com.codeborne.selenide.Selenide;
-import com.codeborne.selenide.SelenideElement;
 import com.codeborne.selenide.logevents.SelenideLogger;
 import groovy.util.logging.Slf4j;
 import io.qameta.allure.selenide.AllureSelenide;
-import object.ConfiguratorMain;
-import object.MainPage;
 import org.junit.jupiter.api.*;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import ui_tests.AssertsBasic.AssertMainPage;
 
 import static com.codeborne.selenide.Selenide.$x;
 
@@ -19,7 +19,7 @@ public class ChecksMainPage {
     private static final Logger log = LoggerFactory.getLogger(ChecksMainPage.class);
 
     MainPage mainPage = new MainPage();
-    AssertsBasic.AssertMainPage assertMainPage = new AssertsBasic.AssertMainPage();
+    AssertMainPage assertMainPage = new AssertMainPage();
 
 
     @BeforeAll
@@ -47,6 +47,7 @@ public class ChecksMainPage {
     @DisplayName("Проверка кнопки - Администрирование")
     @Test
     @Tag("Page")
+    @Tag("Smoke")
     public void checkAdminButton(){
         log.info("Проверка кнопки - Администрирование");
         assertMainPage.checkTextAdminButton();
@@ -63,6 +64,7 @@ public class ChecksMainPage {
     @DisplayName("Проверка кнопки - Корзина")
     @Test
     @Tag("Page")
+    @Tag("Smoke")
     public void checkButtonInCart(){
         log.info("Проверка кнопки - Корзина");
         assertMainPage.checkButtonInCartIsVisible();
@@ -79,6 +81,7 @@ public class ChecksMainPage {
     @DisplayName("Проверка видимости наименования магаза")
     @Test
     @Tag("Page")
+    @Tag("Smoke")
     public void checkMainTitle(){
         log.info("Проверка видимости наименования магаза");
         assertMainPage.checkTextMainTitleIsVisible();
@@ -92,6 +95,7 @@ public class ChecksMainPage {
     @DisplayName("Проверка кнопки в корзину")
     @Test
     @Tag("Page")
+    @Tag("Smoke")
     public void checkButtonInCartFirstItem(){
 
         log.info("Проверка Видимости кнопки - в корзину");
@@ -113,6 +117,7 @@ public class ChecksMainPage {
     @DisplayName("Проверка кнопки - +1 товар")
     @Test
     @Tag("Page")
+    @Tag("Smoke")
     public void checkButtonPlusOneFirstItem(){
         log.info("Проверка кнопки - +1 товар");
 

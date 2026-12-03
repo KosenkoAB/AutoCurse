@@ -1,15 +1,16 @@
+package ui_tests;
+
+import Common.ConfiguratorMain;
 import com.codeborne.selenide.Selenide;
 import com.codeborne.selenide.logevents.SelenideLogger;
 import groovy.util.logging.Slf4j;
 import io.qameta.allure.Step;
 import io.qameta.allure.selenide.AllureSelenide;
-import object.AuthPage;
-import object.ConfiguratorMain;
-import object.PageForFourTest;
 import org.junit.jupiter.api.*;
 import org.openqa.selenium.Alert;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
+import ui_tests.AssertsBasic.AssertForFourTest;
 
 
 import static com.codeborne.selenide.Selenide.sleep;
@@ -22,7 +23,7 @@ public class ChecksForFourTest {
 
     private static final Logger log = LoggerFactory.getLogger(ChecksForFourTest.class);
 
-    AssertsBasic.AssertForFourTest assertForFourTest = new AssertsBasic.AssertForFourTest();
+    AssertForFourTest assertForFourTest = new AssertForFourTest();
 
 
 

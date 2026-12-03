@@ -1,9 +1,9 @@
-package AssertsBasic;
+package ui_tests.AssertsBasic;
 
 import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
-import object.MainPage;
+import ui_tests.MainPage;
 
 import static com.codeborne.selenide.Selenide.$x;
 import static org.assertj.core.api.Assertions.assertThat;

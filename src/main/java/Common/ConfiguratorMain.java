@@ -1,4 +1,4 @@
-package object;
+package Common;
 
 import org.aeonbits.owner.ConfigFactory;
 import org.slf4j.Logger;

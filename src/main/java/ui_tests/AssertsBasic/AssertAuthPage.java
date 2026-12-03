@@ -1,7 +1,7 @@
-package AssertsBasic;
+package ui_tests.AssertsBasic;
 
 import io.qameta.allure.Step;
-import object.AuthPage;
+import ui_tests.AuthPage;
 
 import static org.assertj.core.api.Assertions.assertThat;
 

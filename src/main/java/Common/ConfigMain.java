@@ -1,8 +1,8 @@
-package object;
+package Common;
 
 import org.aeonbits.owner.Config;
 
-@Config.Sources("classpath:configMain.properties")
+@Config.Sources("file:src/main/java/Common/configMain.properties")
 
 public interface ConfigMain extends Config{
 

@@ -1,3 +1,4 @@
+import Common.Configurator;
 import com.codeborne.selenide.Condition;
 import com.codeborne.selenide.DragAndDropOptions;
 import com.codeborne.selenide.Selenide;

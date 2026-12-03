@@ -1,4 +1,4 @@
-package object;
+package ui_tests;
 
 import com.codeborne.selenide.SelenideElement;
 import io.qameta.allure.Step;
@@ -7,7 +7,7 @@ import static com.codeborne.selenide.Selenide.$x;
 
 public class MainPage {
 
-    private final SelenideElement adminButton = $x("//*[@class='btn-outline']");
+    private final SelenideElement adminButton = $x("E");
     private final SelenideElement buttonInCart = $x("//*[@class=\"btn btn-cart\"]");
     private final SelenideElement textMainTitle = $x("//*[@id=\"main-title\"]");
     private final SelenideElement buttonInCartFirstItem = $x("(//button[@data-action=\"add-to-cart\"])[1]");
